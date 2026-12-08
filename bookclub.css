@@ -143,6 +143,6 @@ dialog button { display: block; margin: 0 0 .5rem auto; min-height: 44px; paddin
 }
 .team { background: var(--wine); color: var(--paper); }
 .team-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr)); gap: 2.25rem 1rem; margin-top: 2.4rem; text-align: center; }
-.team-grid .avatar { display: grid; place-items: center; width: 5rem; height: 5rem; margin: 0 auto 1rem; border-radius: 50%; background: var(--peach); color: var(--ink); outline: 1px solid var(--peach); outline-offset: 4px; font: bold 1.9rem var(--display); }
+.team-grid .avatar { display: block; width: 7rem; height: 7rem; margin: 0 auto 1rem; border-radius: 50%; background: var(--peach); outline: 1px solid var(--peach); outline-offset: 4px; }
 .team-grid h3 { font-size: 1.05rem; }
 .team-grid p { color: var(--mist); font-size: .9rem; }
